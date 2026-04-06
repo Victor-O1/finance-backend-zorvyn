@@ -121,7 +121,7 @@ const options: swaggerJsdoc.Options = {
     },
     servers: [
       { url: 'http://localhost:3005', description: 'Local development' },
-      { url: 'https://your-railway-app.up.railway.app', description: 'Production' },
+      { url: 'https://finance-backend-zorvyn-6m6c.onrender.com/', description: 'Production' },
     ],
     components: {
       securitySchemes: {
