@@ -86,8 +86,8 @@ src/
 ### 1. Clone & install
 
 ```bash
-git clone <your-repo-url>
-cd finance-backend
+git clone https://github.com/Victor-O1/finance-backend-zorvyn
+cd finance-backend-zorvyn
 npm install
 ```
 
@@ -128,6 +128,7 @@ npm run build && npm start
 ```
 
 Server starts at `http://localhost:3000`
+# See the swagger docs at `http://localhost:3000/api/docs`
 
 ---
 
