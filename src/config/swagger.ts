@@ -120,8 +120,8 @@ const options: swaggerJsdoc.Options = {
       contact: { name: 'Priyesh Jha', email: 'priyeshkumarjha0@gmail.com' },
     },
     servers: [
-      { url: 'http://localhost:3005', description: 'Local development' },
       { url: 'https://finance-backend-zorvyn-6m6c.onrender.com/', description: 'Production' },
+      { url: 'http://localhost:3005', description: 'Local development' },
     ],
     components: {
       securitySchemes: {
