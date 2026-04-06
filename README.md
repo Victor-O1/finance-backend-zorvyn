@@ -287,4 +287,4 @@ Email:    admin@finance.dev
 Password: Admin@1234
 ```
 
-> ⚠️ Change these immediately in any non-local environment.
+> ⚠️ These need to be changed immediately in any non-local environment.
